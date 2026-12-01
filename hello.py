@@ -1,4 +1,4 @@
-print("Hello from Feature 1")
+print("Hello from Git and GitHub")
 
-name = "ABC"
-print("Welcome to GitHub")
+name = "Yagni"
+print("Welcome to Python and GitHub")
